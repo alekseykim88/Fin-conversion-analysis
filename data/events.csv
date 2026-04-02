@@ -1,0 +1,21 @@
+user_id,event_name,event_time,platform,app_version
+1,install,2024-01-01 10:00:00,android,2.2
+1,registration,2024-01-01 10:01:00,android,2.2
+1,sms_confirm,2024-01-01 10:02:00,android,2.2
+1,activation,2024-01-01 10:05:00,android,2.2
+
+2,install,2024-01-01 11:00:00,android,2.3
+2,registration,2024-01-01 11:01:00,android,2.3
+
+3,install,2024-01-01 12:00:00,ios,2.3
+3,registration,2024-01-01 12:01:00,ios,2.3
+3,sms_confirm,2024-01-01 12:02:00,ios,2.3
+3,activation,2024-01-01 12:03:00,ios,2.3
+
+4,install,2024-01-01 13:00:00,android,2.3
+4,registration,2024-01-01 13:01:00,android,2.3
+
+5,install,2024-01-01 14:00:00,android,2.2
+5,registration,2024-01-01 14:01:00,android,2.2
+5,sms_confirm,2024-01-01 14:02:00,android,2.2
+5,activation,2024-01-01 14:04:00,android,2.2
